@@ -3,7 +3,7 @@
 # ==============================================================================
 # 🖥️  INTERACTIVE TERMINAL RESUME — MATTHEW EVANS (RESUME.HTML)
 # ------------------------------------------------------------------------------
-# Description: Standalone interactive HTML5 resume matching the srematt/secunit
+# Description: Standalone interactive HTML5 resume matching the ai-and-sre/secunit
 #              terminal profile with palette, theme, banner, and layout presets.
 # Warning:     ANY SENSITIVE DATA LIKE SECRETS KEYS OR TOKENS GO INTO API_KEYS.ZSH
 # Created:     2026-11-21
@@ -1373,7 +1373,8 @@
         gap: 8px;
         font-family: var(--mono);
       }
-      .proj-top a {
+      .proj-top a,
+      .proj-name {
         font-size: 13.5px;
         font-weight: 700;
         color: var(--accent-ink);
@@ -2550,7 +2551,7 @@
           <div class="c-row">
             <a
               class="c-link"
-              href="https://github.com/srematt"
+              href="https://github.com/ai-and-sre"
               target="_blank"
               rel="noopener noreferrer"
               ><img
@@ -2793,7 +2794,7 @@
                     <div class="job-co">Duke Energy</div>
                     <div class="job-title">Principal Reliability Engineer</div>
                   </div>
-                  <div class="job-meta">Dec 2025 – Present · Remote</div>
+                  <div class="job-meta">Feb 2026 – Present · Remote</div>
                 </div>
                 <p class="git-oneliner">
                   feat(sre): CFR remediation roadmap, pg_lake LSH risk-scoring
@@ -2821,7 +2822,7 @@
                       environment with minimal system access, self-directed cross-team stakeholder
                       discovery and maintained architectural continuity across
                       budget constraints, major restructuring, and three manager
-                      transitions in 12 months.
+                      transitions in under 12 months.
                     </li>
                     <li>
                       <b>Predictive Change-Risk Scoring Platform (In Progress)</b>
@@ -3035,7 +3036,7 @@
                     </div>
                   </div>
                   <div class="job-meta">
-                    2023 – 2025 · Charlotte, NC / Remote
+                    Dec 2021 – 2025 · Charlotte, NC / Remote
                   </div>
                 </div>
                 <p class="git-oneliner">
@@ -3120,7 +3121,7 @@
                     <div class="job-co">Prometheus Alternative Investments</div>
                     <div class="job-title">Cloud &amp; Security Engineer</div>
                   </div>
-                  <div class="job-meta">2021 – 2023</div>
+                  <div class="job-meta">2021</div>
                 </div>
                 <p class="git-oneliner">
                   arch(aws): ECS Fargate microservices at &gt;99.99%
@@ -3198,10 +3199,11 @@
                   <div>
                     <div class="job-co">Alpha Theory / Centerbook Partners</div>
                     <div class="job-title">
-                      Cloud &amp; Security Engineer · Acting CISO
+                      Cloud &amp; Security Engineer · Acting CISO (2011 – 2020)<br />
+                      CISO &amp; Director of Infrastructure (2005 – 2008)
                     </div>
                   </div>
-                  <div class="job-meta">2006 – 2021</div>
+                  <div class="job-meta">2005 – 2008 · 2011 – 2020</div>
                 </div>
                 <p class="git-oneliner">
                   sec(cloud): on-prem → AWS/Azure migration, containerization,
@@ -3276,7 +3278,7 @@
                       Systems &amp; Reliability Engineer
                     </div>
                   </div>
-                  <div class="job-meta">2009 – 2011 · Greensboro, NC</div>
+                  <div class="job-meta">2008 – 2011 · Greensboro, NC</div>
                 </div>
                 <p class="git-oneliner">
                   feat(aero): reliability engineering &amp; infrastructure
@@ -3354,13 +3356,13 @@
             <div class="earlier-bar">
               <span class="k">Earlier Roles:</span>
               <button type="button" class="earlier-btn" data-role="wellsfargo">
-                Wells Fargo (2023)
+                Wells Fargo (2021)
               </button>
               <button type="button" class="earlier-btn" data-role="ibm">
-                IBM (2007–2009)
+                IBM (2003–2005)
               </button>
               <button type="button" class="earlier-btn" data-role="aig">
-                AIG / United Guaranty (2005–2007)
+                AIG / United Guaranty (2001–2003)
               </button>
             </div>
           </section>
@@ -3386,7 +3388,7 @@
               <li>
                 <a
                   class="c-link"
-                  href="https://github.com/srematt"
+                  href="https://github.com/ai-and-sre"
                   target="_blank"
                   rel="noopener noreferrer"
                   ><img
@@ -3623,11 +3625,21 @@
               <div class="proj-card">
                 <div class="proj-top">
                   <a
-                    href="https://github.com/srematt/blockyDNS"
+                    href="https://github.com/ai-and-sre/the-guild-and-the-redcell"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >srematt/blockyDNS</a
-                  ><span class="proj-lang">Go · DNS</span>
+                    >the-guild-and-the-redcell</a
+                  ><span class="proj-lang">AI · Multi-Agent</span>
+                </div>
+                <p class="proj-desc">
+                  Multi-agent framework in which builder agents cannot approve
+                  their own code: a read-only, cross-vendor Red Cell reviews
+                  architecture and security before every release.
+                </p>
+              </div>
+              <div class="proj-card">
+                <div class="proj-top">
+                  <span class="proj-name">blockyDNS</span><span class="proj-lang">Go · DNS</span>
                 </div>
                 <p class="proj-desc">
                   Autonomous DNS resolution and security stack combining Blocky,
@@ -3636,12 +3648,7 @@
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <a
-                    href="https://github.com/srematt/razer-cooler"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >srematt/razer-cooler</a
-                  ><span class="proj-lang">Go · TUI</span>
+                  <span class="proj-name">razer-cooler</span><span class="proj-lang">Go · TUI</span>
                 </div>
                 <p class="proj-desc">
                   Bubble Tea terminal hardware manager and cooling controller
@@ -3651,12 +3658,7 @@
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <a
-                    href="https://github.com/srematt/antiToil"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >srematt/antiToil</a
-                  ><span class="proj-lang">SRE · Automation</span>
+                  <span class="proj-name">antiToil</span><span class="proj-lang">SRE · Automation</span>
                 </div>
                 <p class="proj-desc">
                   Automated reliability and toil-elimination toolkit built to
@@ -3666,12 +3668,7 @@
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <a
-                    href="https://github.com/srematt/ai-agents-rules-skills"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >srematt/ai-agents-rules-skills</a
-                  ><span class="proj-lang">AI · Governance</span>
+                  <span class="proj-name">ai-agents-rules-skills</span><span class="proj-lang">AI · Governance</span>
                 </div>
                 <p class="proj-desc">
                   Unified multi-agent rules, domain skills, and cross-LLM memory
@@ -3681,12 +3678,7 @@
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <a
-                    href="https://github.com/srematt/ai-change-risk-scoring-system"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >ai-change-risk-scoring-system</a
-                  ><span class="proj-lang">AI · pg_lake</span>
+                  <span class="proj-name">ai-change-risk-scoring-system</span><span class="proj-lang">AI · pg_lake</span>
                 </div>
                 <p class="proj-desc">
                   AI-enabled scoring system that utilizes combined and
@@ -4297,8 +4289,8 @@
         var earlierRoles = {
           wellsfargo: {
             co: "Wells Fargo",
-            title: "Cloud &amp; Reliability Engineer (Contract)",
-            meta: "2023 · Charlotte, NC",
+            title: "Senior SRE Lead (Contract)",
+            meta: "2021 · 6 months · Charlotte, NC",
             bullets: [
               "Engineered resilient cloud infrastructure automation and CI/CD reliability guardrails for enterprise financial platforms under strict regulatory controls.",
               "Standardized Terraform provisioning patterns, automated compliance checks, and operational runbooks to reduce manual change overhead.",
@@ -4308,7 +4300,7 @@
           honda: {
             co: "Honda Aircraft Company",
             title: "Systems &amp; Reliability Engineer",
-            meta: "2009 – 2011 · Greensboro, NC",
+            meta: "2008 – 2011 · Greensboro, NC",
             bullets: [
               "Built foundational reliability engineering practices for mission-critical aerospace engineering and manufacturing systems where safety and uptime were paramount.",
               "Automated server provisioning, configuration management, and monitoring workflows to eliminate manual toil and stabilize production operations.",
@@ -4318,8 +4310,8 @@
           },
           ibm: {
             co: "IBM",
-            title: "Systems &amp; Infrastructure Engineer",
-            meta: "2007 – 2009 · Research Triangle Park / Charlotte, NC",
+            title: "Senior System X Backoffice Engineer",
+            meta: "2003 – 2005 · Research Triangle Park / Charlotte, NC",
             bullets: [
               "Delivered enterprise systems administration, high-availability server architecture, and automated patch/configuration management across large-scale client environments.",
               "Collaborated across global engineering teams to troubleshoot complex production incidents and standardize deployment procedures.",
@@ -4329,8 +4321,8 @@
           },
           aig: {
             co: "AIG / United Guaranty",
-            title: "Infrastructure &amp; Systems Engineer",
-            meta: "2005 – 2007 · Greensboro, NC",
+            title: "Senior Security Engineer",
+            meta: "2001 – 2003 · Greensboro, NC",
             bullets: [
               "Supported core financial-services data center infrastructure, maintaining high availability, backup/recovery readiness, and security hardening across regulated workloads.",
               "Introduced automated system health checks and repeatable build scripts to improve operational consistency.",
