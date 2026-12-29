@@ -1368,9 +1368,10 @@
       }
       .proj-top {
         display: flex;
+        flex-wrap: wrap;
         align-items: baseline;
         justify-content: space-between;
-        gap: 8px;
+        gap: 6px 8px;
         font-family: var(--mono);
       }
       .proj-top a,
@@ -1382,9 +1383,24 @@
         min-height: 24px;
         display: inline-flex;
         align-items: center;
+        overflow-wrap: anywhere;
       }
       .proj-top a:hover {
         text-decoration: underline;
+      }
+      .proj-badges {
+        display: inline-flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 5px;
+      }
+      .proj-priv {
+        font-size: 10.5px;
+        color: var(--muted);
+        background: transparent;
+        border: 1px dashed var(--border);
+        padding: 1px 6px;
+        border-radius: 4px;
       }
       .proj-lang {
         font-size: 11px;
@@ -3628,63 +3644,120 @@
                     href="https://github.com/ai-and-sre/the-guild-and-the-redcell"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >the-guild-and-the-redcell</a
-                  ><span class="proj-lang">AI · Multi-Agent</span>
+                    >guild-and-redcell</a
+                  >
+                  <span class="proj-badges"
+                    ><span class="proj-lang"
+                      >JS · Prompts/Skills · MCP · Routing</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  Multi-agent framework in which builder agents cannot approve
-                  their own code: a read-only, cross-vendor Red Cell reviews
-                  architecture and security before every release.
+                  Multi-agent orchestration pairing Google Gemini builders (The
+                  Guild) with read-only Anthropic Claude Opus reviewers (The Red
+                  Cell), enforcing scoped Bifrost Virtual MCP access,
+                  cross-company LLM routing, review-cycle caps, and an
+                  interactive JS comic guide.
                 </p>
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <span class="proj-name">blockyDNS</span><span class="proj-lang">Go · DNS</span>
+                  <span class="proj-name">ai-agents-shared-memory</span>
+                  <span class="proj-badges"
+                    ><span class="proj-priv" title="Private repository"
+                      >Private</span
+                    ><span class="proj-lang"
+                      >Rust · SQLite/Vector · GitHub Actions</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  Autonomous DNS resolution and security stack combining Blocky,
-                  DNSCrypt, Caddy TLS termination, and real-time telemetry.
+                  GitOps long-term memory daemon, MCP server, CLI, and VS Code
+                  extension (<code>memd</code>) giving Claude, Gemini, Codex,
+                  and Cursor one Markdown memory repo with SQLite FTS5 +
+                  on-device vector search, <code>^ULID</code> 3-way merges,
+                  workspace isolation, and AES-256-GCM encryption.
                 </p>
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <span class="proj-name">razer-cooler</span><span class="proj-lang">Go · TUI</span>
+                  <span class="proj-name"
+                    >ai-team-platform-management-control-plane</span
+                  >
+                  <span class="proj-badges"
+                    ><span class="proj-priv" title="Private repository"
+                      >Private</span
+                    ><span class="proj-lang"
+                      >GitOps · Python · Docker · GitHub Actions</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  Bubble Tea terminal hardware manager and cooling controller
-                  for Razer laptop cooling pads and Chroma peripherals via
-                  native macOS IOKit and Linux OpenRazer.
+                  Declarative GitOps control plane for a hosted Bifrost MCP &amp;
+                  LLM gateway: compiles and validates providers, CEL routing
+                  rules, Virtual Keys, hourly token limits, daily/monthly USD
+                  budgets, prompt guardrails, and agent skills into Docker
+                  Compose with a self-service usage portal.
                 </p>
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <span class="proj-name">antiToil</span><span class="proj-lang">SRE · Automation</span>
+                  <span class="proj-name">modern-dns-server-platform</span>
+                  <span class="proj-badges"
+                    ><span class="proj-priv" title="Private repository"
+                      >Private</span
+                    ><span class="proj-lang"
+                      >Rust · Corrosion CRDT · Caddy</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  Automated reliability and toil-elimination toolkit built to
-                  standardize operational workflows and remove repetitive manual
-                  engineering overhead.
+                  Leaderless multi-master DNS/DoT/DoH/DoH3, DNSCrypt v2, and web
+                  admin platform: core <code>hickory-ui</code>, Corrosion, and
+                  <code>:443</code> Caddy HA edge run in hardened Google
+                  Distroless containers with CRDT replication across LAN and
+                  WireGuard nodes.
                 </p>
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <span class="proj-name">ai-agents-rules-skills</span><span class="proj-lang">AI · Governance</span>
+                  <span class="proj-name">razer-cooler control for macos</span>
+                  <span class="proj-badges"
+                    ><span class="proj-priv" title="Private repository"
+                      >Private</span
+                    ><span class="proj-lang"
+                      >Rust · Swift 6 · macOS IOKit/SMC</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  Unified multi-agent rules, domain skills, and cross-LLM memory
-                  architecture shared across Claude Code, Cursor, Antigravity,
-                  and Gemini.
+                  Zero-<code>sudo</code> macOS <code>launchd</code> hardware
+                  daemon, Ratatui TUI, and native Swift 6 menu bar app driving
+                  Razer Laptop Cooling Pads and Chroma peripherals from 44+ live
+                  1 Hz Apple Silicon SoC die/SMC sensors via direct
+                  <code>IOKit</code> USB HID reports.
                 </p>
               </div>
               <div class="proj-card">
                 <div class="proj-top">
-                  <span class="proj-name">ai-change-risk-scoring-system</span><span class="proj-lang">AI · pg_lake</span>
+                  <span class="proj-name"
+                    >ai-security-cam-video-event-parser</span
+                  >
+                  <span class="proj-badges"
+                    ><span class="proj-priv" title="Private repository"
+                      >Private</span
+                    ><span class="proj-lang"
+                      >Rust · Zsh · Python · Gemini · pgvector</span
+                    ></span
+                  >
                 </div>
                 <p class="proj-desc">
-                  AI-enabled scoring system that utilizes combined and
-                  deterministic semantic hashing to evaluate and assign a risk
-                  score to upcoming changes, enabling interdiction before the
-                  implementation date.
+                  Distributed Apple Silicon VideoToolbox pipeline that slices
+                  NAS security clips into overlapping H.264 chunks and 3×3
+                  contact sheets across Mac nodes, classifies events via Gemini
+                  structured VLM output into PostgreSQL/<code>pgvector</code>,
+                  and dispatches <code>ntfy</code> alerts, managed via a Rust
+                  Safari UI.
                 </p>
               </div>
             </div>
